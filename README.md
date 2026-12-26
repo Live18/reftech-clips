@@ -12,7 +12,7 @@ Requires 64-bit Windows 10 or later.
 ## Good to know
 - Clips are not saved when you close the app, so export them first.
 - A clip may start slightly before your In point. That is the tradeoff for keeping the original quality.
-- Windows only for now. Want a Mac version? Let me know.
+- Windows only for now. Want a Mac version or found a bug? [Tell me here](../../issues).
 
 ## License and credits
 RefTech Clips is free to use. Its source code is not public.
